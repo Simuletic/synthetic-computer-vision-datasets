@@ -4,23 +4,31 @@ Explore Simuletic samples for CCTV, driver monitoring, retail, wildfire and aeri
 
 **Non-commercial use.** The 13 samples in this release use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Credit Simuletic, identify changes and share adaptations under the applicable ShareAlike terms. [Request a commercial licence](https://simuletic.com/contact) or email contact@simuletic.com.
 
-## Sample catalogue
+## Download one sample at a time
 
-| Simuletic dataset | Contents | Public sample |
+Choose a ZIP below. The [release files](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/tag/v2026.12) include 13 independent archives. Each one keeps the original Kaggle file paths and adds a README and licence. The automatic GitHub source archives contain the catalogue and checksums only.
+
+| Simuletic dataset | Contents | Download ZIP |
 | --- | --- | --- |
-| [Fight and aggressive poses](https://simuletic.com/datasets/cctv-aggressive-pose-detection-dataset) | 103 JPEGs with person boxes and 17 keypoints | [Kaggle](https://www.kaggle.com/datasets/simuletic/cctv-aggressive-poses-and-fight-detection-dataset/versions/1) |
-| [Driver drowsiness](https://simuletic.com/datasets/driver-drowsiness-detection-dataset) | 168 JPEGs, 6 JSON files and 6 annotated videos | [Kaggle](https://www.kaggle.com/datasets/simuletic/driver-drowsiness-detection-monitoring-dataset/versions/1) |
-| [Retail shoplifting](https://simuletic.com/datasets/cctv-shoplifting-detection-dataset) | 8 source clips, 456 labelled frames and 8 caption files | [Kaggle](https://www.kaggle.com/datasets/simuletic/cctv-shoplifting-detection-dataset-yolo-and-vlm/versions/1) |
-| [CCTV smoke and fire](https://simuletic.com/datasets/cctv-smoke-fire-emergency-detection-dataset) | 239 image and label pairs plus a preview | [Kaggle](https://www.kaggle.com/datasets/simuletic/cctv-smoke-and-fire-emergency-detection-dataset/versions/4) |
-| [Distant wildfire smoke](https://simuletic.com/datasets/long-distance-wildfire-smoke-detection-dataset) | 239 images with YOLO boxes and captions | [Kaggle](https://www.kaggle.com/datasets/simuletic/long-distance-wildfire-and-smoke-detection-dataset/versions/2) |
-| [ATM robbery](https://simuletic.com/datasets/cctv-atm-robbery-detection-dataset) | 237 labelled scenes plus previews | [Kaggle](https://www.kaggle.com/datasets/simuletic/cctv-atm-robbery-detection-dataset-gun-and-knife/versions/1) |
-| [Pedestrian attributes](https://simuletic.com/datasets/pedestrian-attribute-recognition-dataset) | 999 images with JSONL records | [Kaggle](https://www.kaggle.com/datasets/simuletic/cctv-pedestrian-1k-person-attribute-dataset/versions/4) |
-| [Vision-language grounding](https://simuletic.com/vlm) | 146 images with 412 question and answer pairs | [Kaggle](https://www.kaggle.com/datasets/simuletic/surveillance-vlm-weapon-and-knife-detection-dataset/versions/1) |
-| [Rifles vs umbrellas](https://simuletic.com/datasets/cctv-weapon-detection-rifles-vs-umbrellas) | 120 labelled images plus previews | [Kaggle](https://www.kaggle.com/datasets/simuletic/cctv-weapon-detection-rifles-vs-umbrellas/versions/2) |
-| [Handgun vs bag of chips](https://simuletic.com/datasets/weapon-detection-handgun-vs-chips) | 110 images with YOLO labels | [Kaggle](https://www.kaggle.com/datasets/simuletic/weapon-detection-dataset-handgun-vs-bag-of-chips/versions/3) |
-| [Airport drone safety](https://simuletic.com/datasets/airport-drone-threat-safety-dataset) | 111 labelled images plus a preview | [Kaggle](https://www.kaggle.com/datasets/simuletic/airport-drone-threat-and-safety-dataset/versions/1) |
-| [Drone swarms](https://simuletic.com/datasets/military-drone-swarm-saturation-attack-dataset) | 117 labelled images plus a preview | [Kaggle](https://www.kaggle.com/datasets/simuletic/military-drone-swarm-and-saturation-attack-dataset/versions/1) |
-| [Aerial tank detection](https://simuletic.com/datasets/uav-aerial-battle-tank-detection-dataset) | 164 aerial images with YOLO labels | [Kaggle](https://www.kaggle.com/datasets/simuletic/uav-and-aerial-view-battle-tank-detection-dataset/versions/1) |
+| [Fight and aggressive poses](https://simuletic.com/datasets/cctv-aggressive-pose-detection-dataset) | 103 JPEGs with person boxes and 17 keypoints | [21.2 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/fight-pose.zip) |
+| [Driver drowsiness](https://simuletic.com/datasets/driver-drowsiness-detection-dataset) | 168 JPEGs, 6 JSON files and 6 annotated videos | [8.6 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/driver-drowsiness.zip) |
+| [Retail shoplifting](https://simuletic.com/datasets/cctv-shoplifting-detection-dataset) | 8 source clips, 456 labelled frames and 8 caption files | [505.1 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/retail-shoplifting.zip) |
+| [CCTV smoke and fire](https://simuletic.com/datasets/cctv-smoke-fire-emergency-detection-dataset) | 239 image and label pairs plus a preview | [339.0 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/cctv-smoke-fire.zip) |
+| [Distant wildfire smoke](https://simuletic.com/datasets/long-distance-wildfire-smoke-detection-dataset) | 239 images with YOLO boxes and captions | [430.4 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/wildfire-smoke.zip) |
+| [ATM robbery](https://simuletic.com/datasets/cctv-atm-robbery-detection-dataset) | 237 labelled scenes plus previews | [269.8 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/atm-robbery.zip) |
+| [Pedestrian attributes](https://simuletic.com/datasets/pedestrian-attribute-recognition-dataset) | 999 images with JSONL records | [1.27 GB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/pedestrian-attributes.zip) |
+| [Vision-language grounding](https://simuletic.com/vlm) | 146 images with 412 question and answer pairs | [222.6 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/visual-grounding.zip) |
+| [Rifles vs umbrellas](https://simuletic.com/datasets/cctv-weapon-detection-rifles-vs-umbrellas) | 120 labelled images plus previews | [19.3 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/rifles-umbrellas.zip) |
+| [Handgun vs bag of chips](https://simuletic.com/datasets/weapon-detection-handgun-vs-chips) | 110 images with YOLO labels | [169.3 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/handgun-chips.zip) |
+| [Airport drone safety](https://simuletic.com/datasets/airport-drone-threat-safety-dataset) | 111 labelled images plus a preview | [143.4 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/airport-drone.zip) |
+| [Drone swarms](https://simuletic.com/datasets/military-drone-swarm-saturation-attack-dataset) | 117 labelled images plus a preview | [152.4 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/drone-swarms.zip) |
+| [Aerial tank detection](https://simuletic.com/datasets/uav-aerial-battle-tank-detection-dataset) | 164 aerial images with YOLO labels | [171.6 MB](https://github.com/Simuletic/synthetic-computer-vision-datasets/releases/download/v2026.12/aerial-tanks.zip) |
+
+### Verify a download
+
+[Download SHA256SUMS](./SHA256SUMS) into the same folder as your ZIP. On Linux, run `sha256sum --ignore-missing -c SHA256SUMS`. On macOS, use `shasum -a 256 driver-drowsiness.zip` and compare the result with the matching line.
+
+The [machine-readable catalogue](./catalogue.csv) lists every download, source version, file count, original archive hash and packaged archive hash.
 
 ## Five more samples on GitHub
 
